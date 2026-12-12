@@ -30,13 +30,13 @@
 </div>
 
 ### Languages and Tools:
-[![My Skills](https://skillicons.dev/icons?i=flutter,dart,firebase,github,git,linux,figma,kali,cpp,androidstudio,docker,vercel&perline=6)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=flutter,firebase,github,git,linux,figma,kali,androidstudio,docker,vercel&perline=5)](https://skillicons.dev)
 
-### Frontend Languages:
-[![My Skills](https://skillicons.dev/icons?i=js,html,css,jquery,bootstrap,react,python,ts)](https://skillicons.dev)
+### Programming Languages:
+[![My Skills](https://skillicons.dev/icons?i=cpp,python,dart&perline=3)](https://skillicons.dev)
 
-### Backend Languages:
-[![My Skills](https://skillicons.dev/icons?i=nodejs,mysql,go,supabase,postgres)](https://skillicons.dev)
+### Databases:
+[![My Skills](https://skillicons.dev/icons?i=mysql,firebase,supabase&perline=3)](https://skillicons.dev)
 
 ### Machine Learning / Data Science:
 [![My Skills](https://skillicons.dev/icons?i=sklearn,anaconda&perline=5)](https://skillicons.dev)
