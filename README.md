@@ -1,51 +1,27 @@
-<h1 align="center">Hi 👋, I'm Malik Ahmad Rasheed</h1>
+ai/ml learner. building with flutter. bug fixer.
 
-<img align="right" width="150" height="150" alt="Mongryong waving" src="https://github.com/user-attachments/assets/8ccb4959-81f6-4a76-a32a-e0394e99f820" />
+<p>
+  <a href="https://www.linkedin.com/in/malik-ahmad-rasheed-3768902a9/"><img src="https://skillicons.dev/icons?i=linkedin" height="22" alt="LinkedIn"/></a>&nbsp;
+  <a href="https://x.com/_ahmaddii"><img src="https://img.shields.io/badge/-000000?style=flat-square&logo=x&logoColor=white" height="22" alt="X"/></a>&nbsp;
+  <a href="mailto:malikahmad6666666@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="22" alt="Email"/></a>&nbsp;
+  <a href="https://www.instagram.com/pulsarx.inc/"><img src="https://skillicons.dev/icons?i=instagram" height="22" alt="Instagram"/></a>
+</p>
 
-- 🔭 I’m currently working on AI And Machine Learning
-- 🌱 I’m currently learning Python
-- 💬 Ask me anything about Tech
-- 📫 How to reach me: [malikahmad6666666@gmail.com](mailto:malikahmad6666666@gmail.com)
-- ⚡ Fun fact: I'm Bug Fixer.
+tldr; i'm just a guy with a linux machine and an ide. i build apps, break things, fix the bugs and learn something from each one. mostly flutter/dart and python, with firebase or supabase behind them.
 
-<br clear="both"/>
+pakistan-based developer working on ai and machine learning. i'm currently learning python and getting hands-on with scikit-learn, pandas and numpy. ask me anything about tech.
 
-### Connect with me:
-<div id="badges">
-  <a href="https://github.com/ahmaddii">
-    <img src="https://img.shields.io/badge/Github-white?style=for-the-badge&logo=Github&logoColor=black" alt="Github Badge"/>
-  </a>
-  <a href="https://www.linkedin.com/in/malik-ahmad-rasheed-3768902a9/">
-    <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
-  </a>
-   <a href="https://www.instagram.com/pulsarx.inc/?hl=en">
-    <img src="https://img.shields.io/badge/Instagram-purple?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram Badge"/>
-  </a>
-   <a href="https://www.facebook.com/mlk.ahmd.585443/">
-    <img src="https://img.shields.io/badge/Facebook-blue?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook Badge"/>
-  </a>
-   <a href="https://x.com/_ahmaddii">
-    <img src="https://img.shields.io/badge/Twitter-blue?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter Badge"/>
-  </a>
-</div>
+## stack.
 
-### Languages and Tools:
-[![My Skills](https://skillicons.dev/icons?i=flutter,firebase,github,git,linux,figma,kali,androidstudio,docker,vercel&perline=5)](https://skillicons.dev)
+**languages:** python, dart, c++  
+**mobile:** flutter, firebase, android studio  
+**ml/data:** scikit-learn, pandas, numpy, anaconda, colab  
+**databases:** mysql, supabase, firebase  
+**tools:** git, linux, kali, docker, vercel, figma, postman
 
-### Programming Languages:
-[![My Skills](https://skillicons.dev/icons?i=cpp,python,dart&perline=3)](https://skillicons.dev)
+<!--
+## projects.
 
-### Databases:
-[![My Skills](https://skillicons.dev/icons?i=mysql,firebase,supabase&perline=3)](https://skillicons.dev)
-
-### Machine Learning / Data Science:
-[![My Skills](https://skillicons.dev/icons?i=sklearn,anaconda&perline=5)](https://skillicons.dev)
-<br>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
-<img src="https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white" alt="Google Colab"/>
-
-### Restful API:
-[![My Skills](https://skillicons.dev/icons?i=postman,gitlab)](https://skillicons.dev)
-<br>
-⭐️ From [MalikAhmad](https://github.com/ahmaddii)
+- [project name](repo link): one line on what it does
+- [project name](repo link): one line on what it does
+-->
