@@ -1,4 +1,4 @@
-ai/ml learner. building with flutter. bug fixer.
+ai/ml learner. building with Python. bug fixer.
 
 <p>
   <a href="https://www.linkedin.com/in/malik-ahmad-rasheed-3768902a9/"><img src="https://skillicons.dev/icons?i=linkedin" height="22" alt="LinkedIn"/></a>&nbsp;
@@ -7,7 +7,7 @@ ai/ml learner. building with flutter. bug fixer.
   <a href="https://www.instagram.com/pulsarx.inc/"><img src="https://skillicons.dev/icons?i=instagram" height="22" alt="Instagram"/></a>
 </p>
 
-tldr; i'm just a guy with a linux machine and an ide. i build apps, break things, fix the bugs and learn something from each one. mostly flutter/dart and python, with firebase or supabase behind them.
+tldr; i'm just a guy with a Pop os linux machine and an ide. i build softwares, break things, fix the bugs and learn something from each one. mostly flutter/dart and python, with firebase or supabase behind them.
 
 pakistan-based developer working on ai and machine learning. i'm currently learning python and getting hands-on with scikit-learn, pandas and numpy. ask me anything about tech.
 
